@@ -7,7 +7,7 @@ These notes deliberately separate what is visible from what is inferred.
 - The account settings page contains a **Danger Zone** with a **Delete Account** action.
 - Clicking the action opens a confirmation modal.
 - The modal asks the user to type the account email to confirm.
-- The correct account email is visible in the recording before the final click; the public copy is redacted.
+- The correct account email is visible in the presentation recording before the final click.
 - The final **Delete Account** button is clicked.
 - The recorded UI remains on the delete dialog instead of showing a successful completion state.
 - DevTools Elements inspection is opened during the investigation.

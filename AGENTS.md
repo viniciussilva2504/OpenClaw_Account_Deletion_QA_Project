@@ -49,7 +49,7 @@ Relevant files may include:
 - `README.md`
 - `evidence/`
 - `evidence/account-deletion-reproduction-original.mp4`
-- `evidence/account-deletion-reproduction-redacted.mp4`
+- `evidence/account-deletion-reproduction.mp4` (presentation copy; account email visible with reporter approval)
 - screenshots and extracted video frames
 
 The original video contains the user's personal email address.

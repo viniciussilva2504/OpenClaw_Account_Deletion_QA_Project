@@ -5,7 +5,7 @@
 ### Reviewed
 
 - Project instructions, README, handoff, bug report, test plan, and technical observations.
-- Four redacted evidence screenshots and evidence directory notes. The original private recording is not present in the repository.
+- Four presentation screenshots and evidence directory notes. The supplied source recording is present in the repository.
 - Existing TypeScript Playwright specs, local bug fixture, Playwright config, and package metadata.
 
 ### Evidence-based findings

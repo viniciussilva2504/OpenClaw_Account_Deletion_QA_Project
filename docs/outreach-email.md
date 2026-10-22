@@ -12,7 +12,7 @@ While testing OpenClaw, I exercised a broad range of the platform's functionalit
 
 The issue occurs during the account cancellation/deletion process. After entering the account email in the confirmation dialog, the final Delete Account action does not complete the deletion flow.
 
-I recorded the complete interaction and attached a redacted reproduction video so your team can review the behaviour directly.
+I recorded the complete interaction and attached a reproduction video so your team can review the behaviour directly.
 
 From a QA perspective, this appears to be a functional defect in the account lifecycle flow because the expected user journey cannot be completed. I have documented the expected and actual behaviour, impact, environment, and suggested investigation areas in the accompanying bug report.
 

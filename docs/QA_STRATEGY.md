@@ -2,7 +2,7 @@
 
 ## Scope and evidence standard
 
-The reported issue is a black-box UI failure in one recorded session: after the account email was entered and the final confirmation button was clicked, the deletion dialog remained visible without an explicit completion state. The recording and redacted frames support that observation. They do not show the HTTP exchange or establish the resulting server-side account state.
+The reported issue is a black-box UI failure in one recorded session: after the account email was entered and the final confirmation button was clicked, the deletion dialog remained visible without an explicit completion state. The recording and frames support that observation. They do not show the HTTP exchange or establish the resulting server-side account state.
 
 Treat this as a functional account-lifecycle defect pending independent reproduction. Keep observed facts, expected behavior, technical hypotheses, and confirmed cause separate. Do not use a real account for destructive regression coverage.
 
@@ -33,4 +33,4 @@ The TypeScript live probe is opt-in (`RUN_LIVE_PROBE=true`) and aborts all HTTP 
 - Documented API contract and expected success/error states are available.
 - Deletion endpoint and all alternate deletion paths are identified.
 - A verified server-side cleanup/reset process exists.
-- Network interception, service-worker handling, and evidence redaction are reviewed before execution.
+- Network interception and service-worker handling are reviewed before execution.

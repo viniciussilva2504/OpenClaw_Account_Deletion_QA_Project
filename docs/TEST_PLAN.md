@@ -35,4 +35,4 @@ The legacy TypeScript browser suite is separate and runs with `npm test`. Its re
 
 ## Evidence and result handling
 
-Pytest reports pass/fail/skip counts in the terminal. Playwright traces/screenshots are not enabled for the Python suite by default; no evidence artifacts are expected on a passing run. For failures, capture a redacted screenshot/trace from the local harness only. Never attach a real account email, auth state, or original unredacted recording to public artifacts.
+Pytest reports pass/fail/skip counts in the terminal. Playwright traces/screenshots are not enabled for the Python suite by default; no evidence artifacts are expected on a passing run. For failures, capture screenshots/traces from the local harness. Keep credentials, authentication state, and sensitive request headers out of shared artifacts; the reporter has approved showing their account email in this case study.

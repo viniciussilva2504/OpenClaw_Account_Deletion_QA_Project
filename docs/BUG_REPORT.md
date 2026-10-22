@@ -28,18 +28,18 @@ The application should provide an explicit and truthful outcome: a documented co
 
 ## Actual behavior in evidence
 
-The redacted recording and supplied frames show the dialog present after the final interaction, with no visible success/redirect state in the captured session. The recording does not establish whether the request was sent, rejected, delayed, or completed without a UI transition.
+The recording and supplied frames show the dialog present after the final interaction, with no visible success/redirect state in the captured session. The recording does not establish whether the request was sent, rejected, delayed, or completed without a UI transition.
 
 ## Evidence
 
-- `evidence/account-deletion-reproduction-redacted.mp4`
+- `evidence/account-deletion-reproduction.mp4`
 - `evidence/screenshots/frame-01.png`, `frame-03.png`, `frame-07.png`, `frame-09.png`
 
 The original recording contains personal information and must remain private. The supplied DevTools frame shows a native button and CSS `disabled:` variants; the visible snippet does not show a literal `disabled` attribute. That alone cannot establish whether the control was operable at click time.
 
 ## Challenge / alternative explanations
 
-- The screenshot's blur prevents independently confirming the exact value entered; the handoff says it was the correct account email.
+- The email value is visible in the supplied screenshot; the handoff identifies it as the correct account email.
 - A click is visible/reported, but the frames do not prove that the browser dispatched the intended handler or that the button was enabled at that instant.
 - A request may have been sent and rejected, timed out, or completed while the UI failed to update.
 - Browser/network conditions, session expiry, validation mismatch, an overlay, or delayed UI response could explain the captured state.

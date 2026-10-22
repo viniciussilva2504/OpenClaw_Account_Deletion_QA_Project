@@ -12,7 +12,7 @@
 | Browser visible in evidence | Google Chrome |
 | OS visible in evidence | Windows |
 | Responsive inspection | iPhone SE / `375 x 667` emulation visible in DevTools |
-| Evidence recording | `evidence/account-deletion-reproduction-redacted.mp4` |
+| Evidence recording | `evidence/account-deletion-reproduction.mp4` |
 
 ## Preconditions
 
@@ -55,7 +55,7 @@ This is an observation, not a root-cause conclusion. The failure may involve cli
 - `frame-03.png`: Confirmation dialog with email confirmation field and Delete Account action.
 - `frame-07.png`: Account email populated; final Delete Account action is clicked.
 - `frame-09.png`: DevTools DOM inspection of the final button.
-- `account-deletion-reproduction-redacted.mp4`: full recording with personal email blurred.
+- `account-deletion-reproduction.mp4`: full supplied recording.
 
 ## Suggested investigation areas
 

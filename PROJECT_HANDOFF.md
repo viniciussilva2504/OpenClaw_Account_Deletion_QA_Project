@@ -69,11 +69,11 @@ The original recording is approximately 90 seconds and was provided as:
 
 `Open_Claw_Accont_Delete_Bug.mp4`
 
-For public GitHub use, a redacted copy was created because the original recording visibly contains the account email.
+The presentation copy is supplied without an email blur, at the reporter's request.
 
-### Public-safe evidence included
+### Presentation evidence included
 
-- `evidence/account-deletion-reproduction-redacted.mp4`
+- `evidence/account-deletion-reproduction.mp4`
 - `evidence/screenshots/frame-01.png` – Account page and Danger Zone.
 - `evidence/screenshots/frame-03.png` – Delete Account confirmation modal.
 - `evidence/screenshots/frame-07.png` – Correct email populated and final Delete Account interaction.
@@ -167,7 +167,7 @@ While testing OpenClaw, I exercised a broad range of the platform's functionalit
 
 The issue occurs during the account cancellation/deletion process. After entering the account email in the confirmation dialog, the final Delete Account action does not complete the deletion flow.
 
-I recorded the complete interaction and attached a redacted reproduction video so your team can review the behaviour directly.
+I recorded the complete interaction and attached a reproduction video so your team can review the behaviour directly.
 
 From a QA perspective, this appears to be a functional defect in the account lifecycle flow because the expected user journey cannot be completed. I have documented the expected and actual behaviour, impact, environment, and suggested investigation areas in the accompanying bug report.
 
@@ -217,6 +217,6 @@ Sources:
 ## 10. Accuracy and privacy notes
 
 - The repository does not claim to have established the root cause.
-- The public evidence copy redacts the reporter's account email.
+- The presentation evidence shows the reporter's account email, at the reporter's request.
 - The original recording should not be committed to a public GitHub repository.
 - The live automated test is designed to abort state-changing requests so it cannot intentionally delete a real account.

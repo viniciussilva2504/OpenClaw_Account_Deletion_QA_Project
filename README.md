@@ -2,7 +2,7 @@
 
 ![Animated preview of the account deletion flow](evidence/account-deletion-preview.gif)
 
-*Redacted preview from the supplied reproduction recording.* [Watch the full redacted video](evidence/account-deletion-reproduction-redacted.mp4).
+*Preview from the supplied reproduction recording.* [Watch the full video](evidence/account-deletion-reproduction.mp4).
 
 A portfolio-ready QA case study documenting a reported account-deletion failure, challenging the available evidence, and building safe, reproducible browser coverage.
 
@@ -14,7 +14,7 @@ A portfolio-ready QA case study documenting a reported account-deletion failure,
 **Category:** Functional / Account lifecycle / Account management  
 **Proposed severity:** High – user-requested account deletion is blocked  
 **Affected surface observed in evidence:** `https://clawbro.ai/pt/dashboard`  
-**Evidence:** `evidence/account-deletion-reproduction-redacted.mp4` and screenshots in `evidence/screenshots/`
+**Evidence:** `evidence/account-deletion-reproduction.mp4` and screenshots in `evidence/screenshots/`
 
 ### Reproduction flow
 
@@ -58,9 +58,9 @@ The live probe stays skipped unless explicitly opted in and supplied with an aut
 
 ## Evidence
 
-The public-safe evidence copy has the account email blurred. The original recording should not be committed to a public repository because it contains personal information.
+The presentation recording and screenshots show the account email without a blur, as requested by the reporter.
 
-- `evidence/account-deletion-reproduction-redacted.mp4`
+- `evidence/account-deletion-reproduction.mp4`
 - `evidence/screenshots/frame-01.png` – Account page / Danger Zone
 - `evidence/screenshots/frame-03.png` – Delete Account confirmation modal
 - `evidence/screenshots/frame-07.png` – Email entered and final button clicked
