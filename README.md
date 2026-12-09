@@ -79,5 +79,3 @@ See the case-study documents:
 - `docs/BUG_REPORT.md` – evidence-based report with alternative explanations and missing evidence.
 - `docs/INVESTIGATION_LOG.md` – investigation history, changes, and remaining risks.
 - `docs/technical-observations.md` – evidence-based observations from the recording, without claiming an unverified root cause.
-- `docs/outreach-email.md` – professional outreach message to the product/engineering team.
-- `docs/professional-context.md` – concise profile context for presenting the author as a QA/full-stack candidate.
